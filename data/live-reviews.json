@@ -1,0 +1,26 @@
+[
+  {
+    "id": "069bb8ff-c073-4d58-8b34-49516b528d00",
+    "nombre_usuario": "Luis M.",
+    "rating": 5,
+    "comentario": "La instalación fue impecable. Ya no me preocupo por los apagones.",
+    "approved": true,
+    "created_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "a9fdbe00-0ff0-42f9-af4e-9fe842dc059f",
+    "nombre_usuario": "Elena R.",
+    "rating": 5,
+    "comentario": "El kit solar que compré superó mis expectativas. Gran asesoría.",
+    "approved": true,
+    "created_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "b790190b-e337-40e4-adff-188b6c3869ca",
+    "nombre_usuario": "Jorge P.",
+    "rating": 4,
+    "comentario": "Baterías de litio de excelente calidad. 100% recomendados.",
+    "approved": true,
+    "created_at": "2026-12-17T01:07:38.560005+00:00"
+  }
+]

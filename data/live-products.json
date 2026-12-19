@@ -1,0 +1,134 @@
+[
+  {
+    "id": "103aa404-15cc-40dc-84ae-83da31f368c3",
+    "nombre": "Panel Solar Monocristalino 550W",
+    "precio": 280,
+    "imagen_url": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=600&q=80",
+    "categoria": "paneles",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "e4df1eaa-ddb5-4c7c-b8f4-6747f0891a5b",
+    "nombre": "Panel Solar Bifacial 600W Alta Eficiencia",
+    "precio": 340,
+    "imagen_url": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=600&q=80",
+    "categoria": "paneles",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "2a7bafa8-635e-4519-8bad-c400b06d4866",
+    "nombre": "Moto Eléctrica Ciudadana 2000W",
+    "precio": 1450,
+    "imagen_url": "https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=600&q=80",
+    "categoria": "motos",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "c26b9b6d-8208-4b62-9dc4-8b306a5c3b34",
+    "nombre": "Moto Eléctrica Deportiva 3000W",
+    "precio": 2100,
+    "imagen_url": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=600&q=80",
+    "categoria": "motos",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "7cd30df2-e67e-4482-86dd-d54da8e91868",
+    "nombre": "Scooter Eléctrico Ejecutivo 1500W",
+    "precio": 1200,
+    "imagen_url": "https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&w=600&q=80",
+    "categoria": "motos",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "efbda134-44d7-4391-bfe8-bc87b0b28323",
+    "nombre": "Moto Eléctrica Todo Terreno 5000W",
+    "precio": 2900,
+    "imagen_url": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=600&q=80",
+    "categoria": "motos",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "b714fdaf-2dac-4ae3-affb-160ced2990be",
+    "nombre": "Batería de Litio 48V 100Ah",
+    "precio": 1250,
+    "imagen_url": "https://images.unsplash.com/photo-1619640655888-f0945e91e6eb?auto=format&fit=crop&w=600&q=80",
+    "categoria": "baterias",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "22bf5d0f-687f-4a46-93e2-ee37e5a91383",
+    "nombre": "Inversor Híbrido 5KW 48V",
+    "precio": 890,
+    "imagen_url": "https://images.unsplash.com/photo-1545209463-e2825498edbf?auto=format&fit=crop&w=600&q=80",
+    "categoria": "inversores",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "c1e4b41b-8fe0-4f29-84ab-62247c24d760",
+    "nombre": "Bicicleta Eléctrica Fat Tire Pro",
+    "precio": 1500,
+    "imagen_url": "https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=600&q=80",
+    "categoria": "bicicletas",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "29d8dbf8-d627-4a89-9496-46b146b6a668",
+    "nombre": "Kit Solar Residencial 3KW",
+    "precio": 3600,
+    "imagen_url": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=600&q=80",
+    "categoria": "kits",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "d00bb522-863c-41ce-8b57-d13e80b7de60",
+    "nombre": "Cable Solar 10AWG (Rollo 50m)",
+    "precio": 85,
+    "imagen_url": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=600&q=80",
+    "categoria": "cables",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:07:38.560005+00:00",
+    "updated_at": "2026-12-17T01:07:38.560005+00:00"
+  },
+  {
+    "id": "d94ed8bb-4385-4034-8bcf-d8185d317b16",
+    "nombre": "Batería metálica 200 Ah",
+    "precio": 520,
+    "imagen_url": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=600&q=80",
+    "categoria": "baterias",
+    "stock": 0,
+    "descripcion": null,
+    "created_at": "2026-12-17T01:40:24.34748+00:00",
+    "updated_at": "2026-12-17T01:40:24.34748+00:00"
+  }
+]

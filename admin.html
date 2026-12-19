@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Administración | Marianao Solar Energy</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <!-- Login -->
+  <section class="login-view" id="loginView">
+    <div class="login-card">
+      <a class="brand" href="index.html">MARIANAO <span>SOLAR</span></a>
+      <h1>Panel de administración</h1>
+      <p class="login-subtitle">Acceso solo para administradores. Desde aquí gestionas productos, imágenes y comentarios.</p>
+
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="adminEmail">Correo electrónico</label>
+          <input id="adminEmail" name="email" type="email" autocomplete="username" required
+                 placeholder="Tu correo de administrador">
+        </div>
+        <div class="field">
+          <label for="adminPassword">Contraseña</label>
+          <input id="adminPassword" name="password" type="password" autocomplete="current-password" required
+                 placeholder="••••••••">
+        </div>
+        <div class="form-status" id="loginStatus" role="alert" aria-live="assertive"></div>
+        <button class="btn btn-primary btn-block" id="loginBtn" type="submit">Entrar</button>
+      </form>
+
+      <a class="back-link" href="index.html">← Volver al sitio</a>
+    </div>
+  </section>
+
+  <!-- Aplicación -->
+  <div class="admin-app" id="adminView" hidden>
+    <header class="admin-header">
+      <div class="admin-header-left">
+        <a class="brand" href="index.html">MARIANAO <span>SOLAR</span></a>
+        <span class="admin-tag">Administración</span>
+      </div>
+      <div class="admin-header-right">
+        <span class="user-email" id="userEmail"></span>
+        <a class="header-link" href="index.html" target="_blank" rel="noopener">Ver sitio</a>
+        <button class="btn btn-outline btn-small" id="logoutBtn" type="button">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-log-out"></use></svg>
+          Salir
+        </button>
+      </div>
+    </header>
+
+    <main class="admin-main">
+      <div class="stats">
+        <article class="stat">
+          <span class="stat-label">Productos</span>
+          <strong id="statProducts">0</strong>
+        </article>
+        <article class="stat">
+          <span class="stat-label">Disponibles</span>
+          <strong id="statAvailable">0</strong>
+        </article>
+        <article class="stat">
+          <span class="stat-label">Comentarios pendientes</span>
+          <strong id="statPending">0</strong>
+        </article>
+      </div>
+
+      <nav class="admin-tabs" aria-label="Secciones">
+        <button class="admin-tab active" type="button" data-section="products" aria-pressed="true">Productos</button>
+        <button class="admin-tab" type="button" data-section="reviews" aria-pressed="false">Comentarios</button>
+      </nav>
+
+      <section id="productsSection">
+        <div class="section-toolbar">
+          <div>
+            <h2>Productos</h2>
+            <p>Agrega, edita, oculta o elimina equipos del catálogo.</p>
+          </div>
+          <div class="toolbar-actions">
+            <label class="search-field" for="adminSearch">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-search"></use></svg>
+              <span class="sr-only">Buscar productos</span>
+              <input id="adminSearch" type="search" placeholder="Buscar..." autocomplete="off">
+            </label>
+            <button class="btn btn-primary" id="addProductBtn" type="button">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-plus"></use></svg>
+              Agregar producto
+            </button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="products-table">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Categoría</th>
+                <th>Precio</th>
+                <th>Estado</th>
+                <th class="actions-col">Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="productsTableBody"></tbody>
+          </table>
+        </div>
+        <p class="empty-line" id="productsEmpty" hidden>No hay productos que coincidan con la búsqueda.</p>
+        <div class="form-status" id="productsStatus" role="status"></div>
+      </section>
+
+      <section id="reviewsSection" hidden>
+        <div class="section-toolbar">
+          <div>
+            <h2>Comentarios</h2>
+            <p>Los comentarios enviados por clientes quedan pendientes hasta que los apruebes.</p>
+          </div>
+        </div>
+
+        <h3 class="subhead">Pendientes de revisión</h3>
+        <div class="review-list" id="pendingReviews"></div>
+        <p class="empty-line" id="pendingEmpty" hidden>No hay comentarios pendientes.</p>
+
+        <h3 class="subhead">Aprobados</h3>
+        <div class="review-list" id="approvedReviews"></div>
+        <p class="empty-line" id="approvedEmpty" hidden>No hay comentarios aprobados.</p>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal producto -->
+  <dialog class="admin-dialog" id="productDialog" aria-labelledby="productModalTitle">
+    <form class="dialog-card" id="productForm" novalidate>
+      <div class="dialog-head">
+        <h2 id="productModalTitle">Agregar producto</h2>
+        <button class="icon-btn" id="closeProductDialog" type="button" aria-label="Cerrar">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-x"></use></svg>
+        </button>
+      </div>
+
+      <input type="hidden" id="prodId">
+
+      <div class="form-grid">
+        <div class="field field-full">
+          <label for="prodNombre">Nombre del producto</label>
+          <input id="prodNombre" type="text" maxlength="120" required placeholder="Ej.: Panel Solar 550W">
+        </div>
+
+        <div class="field">
+          <label for="prodCategoria">Categoría</label>
+          <select id="prodCategoria" required>
+            <option value="paneles">Paneles Solares</option>
+            <option value="baterias">Baterías de Litio</option>
+            <option value="inversores">Inversores</option>
+            <option value="bicicletas">Bicicletas Eléctricas</option>
+            <option value="motos">Motos Eléctricas</option>
+            <option value="kits">Kits Solares</option>
+            <option value="cables">Cables y Accesorios</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="prodPrecio">Precio (USD)</label>
+          <input id="prodPrecio" type="number" min="0" step="0.01" required placeholder="0.00">
+        </div>
+
+        <div class="field field-full">
+          <label for="prodDescripcion">Descripción</label>
+          <textarea id="prodDescripcion" maxlength="1200" rows="4"
+                    placeholder="Especificaciones, garantía, qué incluye..."></textarea>
+        </div>
+
+        <div class="field field-full">
+          <label for="prodImagen">Imagen del producto</label>
+          <div class="image-editor">
+            <div class="image-preview" id="imagePreviewWrap">
+              <img id="imagePreview" alt="Vista previa del producto">
+            </div>
+            <div class="image-controls">
+              <input id="prodImagen" type="file" accept="image/webp,image/jpeg,image/png" hidden>
+              <label class="btn btn-outline btn-small" for="prodImagen">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-upload"></use></svg>
+                Seleccionar imagen
+              </label>
+              <p class="field-help">Se comprime automáticamente a WebP. Recomendado: 1100 px de ancho, menos de 2 MB.</p>
+              <label class="check-line">
+                <input id="prodRemoveImage" type="checkbox">
+                Quitar la imagen actual
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="field field-full check-grid">
+          <label class="check-line">
+            <input id="prodDisponible" type="checkbox" checked>
+            Disponible para la venta
+          </label>
+          <label class="check-line">
+            <input id="prodActivo" type="checkbox" checked>
+            Visible en el catálogo
+          </label>
+        </div>
+      </div>
+
+      <div class="form-status" id="productStatus" role="status"></div>
+      <div class="dialog-actions">
+        <button class="btn btn-outline" id="cancelProduct" type="button">Cancelar</button>
+        <button class="btn btn-primary" id="saveProduct" type="submit">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js" defer></script>
+  <script src="vendor/supabase-js.min.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+[
+  {
+    "nombre": "Panel Solar Monocristalino 550W",
+    "categoria": "paneles",
+    "full": "img/productos/panel-solar-monocristalino-550w.webp",
+    "thumb": "img/productos/panel-solar-monocristalino-550w-thumb.webp"
+  },
+  {
+    "nombre": "Panel Solar Bifacial 600W Alta Eficiencia",
+    "categoria": "paneles",
+    "full": "img/productos/panel-solar-bifacial-600w.webp",
+    "thumb": "img/productos/panel-solar-bifacial-600w-thumb.webp"
+  },
+  {
+    "nombre": "Moto Eléctrica Ciudadana 2000W",
+    "categoria": "motos",
+    "full": "img/placeholders/motos.svg",
+    "thumb": "img/placeholders/motos.svg"
+  },
+  {
+    "nombre": "Moto Eléctrica Deportiva 3000W",
+    "categoria": "motos",
+    "full": "img/placeholders/motos.svg",
+    "thumb": "img/placeholders/motos.svg"
+  },
+  {
+    "nombre": "Scooter Eléctrico Ejecutivo 1500W",
+    "categoria": "motos",
+    "full": "img/placeholders/motos.svg",
+    "thumb": "img/placeholders/motos.svg"
+  },
+  {
+    "nombre": "Moto Eléctrica Todo Terreno 5000W",
+    "categoria": "motos",
+    "full": "img/placeholders/motos.svg",
+    "thumb": "img/placeholders/motos.svg"
+  },
+  {
+    "nombre": "Batería de Litio 48V 100Ah",
+    "categoria": "baterias",
+    "full": "img/placeholders/baterias.svg",
+    "thumb": "img/placeholders/baterias.svg"
+  },
+  {
+    "nombre": "Inversor Híbrido 5KW 48V",
+    "categoria": "inversores",
+    "full": "img/placeholders/inversores.svg",
+    "thumb": "img/placeholders/inversores.svg"
+  },
+  {
+    "nombre": "Bicicleta Eléctrica Fat Tire Pro",
+    "categoria": "bicicletas",
+    "full": "img/placeholders/bicicletas.svg",
+    "thumb": "img/placeholders/bicicletas.svg"
+  },
+  {
+    "nombre": "Kit Solar Residencial 3KW",
+    "categoria": "kits",
+    "full": "img/productos/kit-solar-residencial-3kw.webp",
+    "thumb": "img/productos/kit-solar-residencial-3kw-thumb.webp"
+  },
+  {
+    "nombre": "Cable Solar 10AWG (Rollo 50m)",
+    "categoria": "cables",
+    "full": "img/placeholders/cables.svg",
+    "thumb": "img/placeholders/cables.svg"
+  },
+  {
+    "nombre": "Batería metálica 200 Ah",
+    "categoria": "baterias",
+    "full": "img/placeholders/baterias.svg",
+    "thumb": "img/placeholders/baterias.svg"
+  }
+]
